@@ -1,0 +1,181 @@
+order_id,order_date,category,product,region,customer_segment,quantity,unit_price,revenue
+ORD-1083,2025-01-01,Electronics,Mechanical Keyboard,North America,Enterprise,4,10.31,41.24
+ORD-1114,2025-01-04,Beauty,Sunscreen SPF50,South America,Consumer,4,140.73,562.92
+ORD-1178,2025-01-05,Sports & Outdoors,Bike Helmet,North America,Consumer,1,90.96,90.96
+ORD-1068,2025-01-06,Books,Design Systems,South America,Consumer,2,147.90,295.80
+ORD-1110,2025-01-08,Apparel,Running Jacket,Europe,Small Business,3,13.12,39.36
+ORD-1065,2025-01-13,Beauty,Clay Mask,Europe,Consumer,3,17.79,53.37
+ORD-1117,2025-01-15,Beauty,Clay Mask,Asia Pacific,Enterprise,4,38.00,152.00
+ORD-1140,2025-01-17,Home & Kitchen,Robot Vacuum,Asia Pacific,Small Business,3,47.31,141.93
+ORD-1003,2025-01-19,Sports & Outdoors,Yoga Mat,Europe,Consumer,1,158.87,158.87
+ORD-1151,2025-01-22,Sports & Outdoors,Trail Backpack,Europe,Enterprise,5,147.39,736.95
+ORD-1126,2025-01-23,Beauty,Sunscreen SPF50,Europe,Consumer,2,79.95,159.90
+ORD-1133,2025-01-23,Sports & Outdoors,Yoga Mat,North America,Enterprise,1,55.24,55.24
+ORD-1167,2025-01-26,Apparel,Sneakers,North America,Consumer,2,52.85,105.70
+ORD-1122,2025-01-30,Sports & Outdoors,Trail Backpack,South America,Enterprise,5,102.26,511.30
+ORD-1031,2025-02-01,Sports & Outdoors,Trail Backpack,Asia Pacific,Enterprise,3,144.42,433.26
+ORD-1141,2025-02-01,Beauty,Clay Mask,Europe,Enterprise,4,56.93,227.72
+ORD-1014,2025-02-04,Apparel,Rain Coat,North America,Enterprise,1,144.79,144.79
+ORD-1052,2025-02-06,Sports & Outdoors,Camping Tent,Europe,Consumer,2,146.89,293.78
+ORD-1054,2025-02-12,Electronics,Wireless Earbuds,Europe,Consumer,2,198.17,396.34
+ORD-1108,2025-02-12,Beauty,Vitamin C Serum,Asia Pacific,Small Business,1,127.73,127.73
+ORD-1145,2025-02-19,Home & Kitchen,Air Fryer,Asia Pacific,Consumer,3,153.64,460.92
+ORD-1171,2025-02-19,Apparel,Denim Jeans,North America,Small Business,2,56.14,112.28
+ORD-1032,2025-02-22,Home & Kitchen,Air Fryer,North America,Consumer,3,118.07,354.21
+ORD-1026,2025-02-23,Sports & Outdoors,Bike Helmet,North America,Small Business,3,197.05,591.15
+ORD-1036,2025-02-23,Beauty,Vitamin C Serum,Asia Pacific,Small Business,3,28.77,86.31
+ORD-1156,2025-02-23,Home & Kitchen,Robot Vacuum,Asia Pacific,Small Business,2,180.65,361.30
+ORD-1020,2025-03-01,Home & Kitchen,Coffee Grinder,Europe,Small Business,3,89.49,268.47
+ORD-1081,2025-03-03,Beauty,Vitamin C Serum,South America,Enterprise,3,113.85,341.55
+ORD-1134,2025-03-04,Apparel,Rain Coat,Europe,Enterprise,5,164.01,820.05
+ORD-1100,2025-03-05,Electronics,Smartwatch,North America,Small Business,3,123.64,370.92
+ORD-1039,2025-03-06,Electronics,Wireless Earbuds,North America,Consumer,4,136.99,547.96
+ORD-1176,2025-03-09,Electronics,Smartwatch,South America,Small Business,3,65.11,195.33
+ORD-1002,2025-03-13,Sports & Outdoors,Trail Backpack,South America,Consumer,3,169.09,507.27
+ORD-1064,2025-03-16,Sports & Outdoors,Trail Backpack,Europe,Small Business,2,104.87,209.74
+ORD-1006,2025-03-18,Home & Kitchen,Cast Iron Skillet,Asia Pacific,Small Business,2,64.00,128.00
+ORD-1113,2025-03-18,Electronics,Smartwatch,Asia Pacific,Enterprise,2,35.74,71.48
+ORD-1023,2025-03-22,Home & Kitchen,Cast Iron Skillet,Europe,Consumer,2,18.06,36.12
+ORD-1102,2025-03-23,Beauty,Clay Mask,South America,Small Business,3,71.65,214.95
+ORD-1120,2025-03-23,Apparel,Running Jacket,Asia Pacific,Consumer,2,125.24,250.48
+ORD-1159,2025-03-24,Beauty,Vitamin C Serum,South America,Enterprise,2,182.45,364.90
+ORD-1166,2025-03-26,Home & Kitchen,Coffee Grinder,Europe,Small Business,3,95.08,285.24
+ORD-1061,2025-04-02,Beauty,Hair Dryer,North America,Small Business,3,45.79,137.37
+ORD-1078,2025-04-03,Sports & Outdoors,Bike Helmet,Europe,Small Business,5,129.92,649.60
+ORD-1135,2025-04-07,Books,Atomic Habits,Europe,Consumer,4,152.96,611.84
+ORD-1035,2025-04-08,Sports & Outdoors,Dumbbell Set,South America,Small Business,1,10.72,10.72
+ORD-1125,2025-04-09,Apparel,Sneakers,Europe,Enterprise,2,191.88,383.76
+ORD-1127,2025-04-09,Home & Kitchen,Air Fryer,South America,Consumer,2,17.27,34.54
+ORD-1116,2025-04-10,Beauty,Lip Balm Set,South America,Consumer,1,163.99,163.99
+ORD-1019,2025-04-11,Apparel,Running Jacket,North America,Enterprise,3,197.83,593.49
+ORD-1146,2025-04-12,Electronics,Mechanical Keyboard,North America,Enterprise,3,54.77,164.31
+ORD-1179,2025-04-13,Beauty,Lip Balm Set,South America,Consumer,5,74.01,370.05
+ORD-1007,2025-04-17,Electronics,Portable SSD,South America,Enterprise,5,26.71,133.55
+ORD-1012,2025-04-18,Apparel,Rain Coat,South America,Enterprise,5,92.06,460.30
+ORD-1142,2025-04-21,Home & Kitchen,Stand Mixer,Asia Pacific,Enterprise,4,83.44,333.76
+ORD-1044,2025-04-23,Sports & Outdoors,Trail Backpack,Asia Pacific,Small Business,5,70.22,351.10
+ORD-1079,2025-04-25,Apparel,Wool Sweater,Asia Pacific,Consumer,3,24.17,72.51
+ORD-1089,2025-04-27,Beauty,Hair Dryer,Asia Pacific,Consumer,4,124.66,498.64
+ORD-1095,2025-04-29,Electronics,Wireless Earbuds,South America,Consumer,1,97.31,97.31
+ORD-1097,2025-05-08,Sports & Outdoors,Dumbbell Set,Asia Pacific,Consumer,1,75.69,75.69
+ORD-1118,2025-05-12,Home & Kitchen,Air Fryer,South America,Small Business,4,135.03,540.12
+ORD-1092,2025-05-13,Apparel,Running Jacket,South America,Enterprise,4,112.70,450.80
+ORD-1130,2025-05-14,Sports & Outdoors,Bike Helmet,Europe,Small Business,3,65.49,196.47
+ORD-1017,2025-05-15,Electronics,Portable SSD,South America,Enterprise,5,49.71,248.55
+ORD-1103,2025-05-16,Apparel,Sneakers,Asia Pacific,Enterprise,2,122.05,244.10
+ORD-1050,2025-05-17,Books,Sapiens,South America,Consumer,1,61.35,61.35
+ORD-1056,2025-05-17,Home & Kitchen,Cast Iron Skillet,South America,Consumer,1,156.79,156.79
+ORD-1091,2025-05-22,Home & Kitchen,Stand Mixer,Asia Pacific,Small Business,2,107.00,214.00
+ORD-1084,2025-05-28,Books,Atomic Habits,North America,Enterprise,4,19.48,77.92
+ORD-1105,2025-06-06,Electronics,Wireless Earbuds,North America,Consumer,2,155.49,310.98
+ORD-1057,2025-06-07,Beauty,Sunscreen SPF50,Europe,Enterprise,1,37.64,37.64
+ORD-1168,2025-06-07,Beauty,Lip Balm Set,South America,Small Business,4,51.61,206.44
+ORD-1025,2025-06-09,Electronics,Smartwatch,South America,Enterprise,5,95.52,477.60
+ORD-1005,2025-06-13,Electronics,Wireless Earbuds,South America,Small Business,2,132.68,265.36
+ORD-1149,2025-06-18,Electronics,4K Monitor,South America,Enterprise,4,193.18,772.72
+ORD-1034,2025-06-20,Apparel,Wool Sweater,Europe,Consumer,1,105.87,105.87
+ORD-1048,2025-06-21,Electronics,Mechanical Keyboard,Asia Pacific,Enterprise,3,94.13,282.39
+ORD-1144,2025-06-23,Apparel,Sneakers,North America,Enterprise,5,127.43,637.15
+ORD-1009,2025-06-25,Sports & Outdoors,Bike Helmet,North America,Enterprise,5,62.87,314.35
+ORD-1072,2025-06-27,Books,The Pragmatic Programmer,South America,Enterprise,4,197.00,788.00
+ORD-1027,2025-06-29,Beauty,Lip Balm Set,South America,Consumer,1,42.17,42.17
+ORD-1104,2025-06-29,Sports & Outdoors,Trail Backpack,South America,Small Business,5,52.12,260.60
+ORD-1150,2025-06-29,Beauty,Lip Balm Set,South America,Enterprise,2,47.09,94.18
+ORD-1070,2025-06-30,Apparel,Wool Sweater,Asia Pacific,Consumer,4,123.06,492.24
+ORD-1028,2025-07-04,Books,Deep Work,Asia Pacific,Enterprise,4,169.03,676.12
+ORD-1165,2025-07-05,Sports & Outdoors,Yoga Mat,North America,Small Business,5,71.99,359.95
+ORD-1053,2025-07-08,Apparel,Wool Sweater,North America,Enterprise,4,184.54,738.16
+ORD-1106,2025-07-11,Apparel,Denim Jeans,Asia Pacific,Enterprise,3,76.22,228.66
+ORD-1004,2025-07-13,Electronics,Wireless Earbuds,Asia Pacific,Small Business,5,70.70,353.50
+ORD-1041,2025-07-15,Home & Kitchen,Robot Vacuum,Asia Pacific,Consumer,3,173.40,520.20
+ORD-1013,2025-07-18,Home & Kitchen,Air Fryer,South America,Consumer,4,181.91,727.64
+ORD-1022,2025-07-18,Sports & Outdoors,Camping Tent,Europe,Consumer,2,137.17,274.34
+ORD-1043,2025-07-20,Books,The Pragmatic Programmer,South America,Enterprise,5,155.65,778.25
+ORD-1058,2025-07-20,Books,Atomic Habits,Asia Pacific,Consumer,1,135.38,135.38
+ORD-1040,2025-07-24,Beauty,Vitamin C Serum,Europe,Small Business,2,168.29,336.58
+ORD-1173,2025-07-24,Electronics,Wireless Earbuds,Asia Pacific,Consumer,3,87.24,261.72
+ORD-1024,2025-07-30,Home & Kitchen,Coffee Grinder,Europe,Enterprise,5,164.22,821.10
+ORD-1055,2025-07-31,Beauty,Clay Mask,South America,Consumer,4,161.74,646.96
+ORD-1067,2025-08-02,Sports & Outdoors,Dumbbell Set,South America,Small Business,3,119.67,359.01
+ORD-1086,2025-08-03,Home & Kitchen,Air Fryer,South America,Enterprise,2,185.43,370.86
+ORD-1119,2025-08-03,Electronics,Smartwatch,South America,Small Business,3,163.55,490.65
+ORD-1129,2025-08-04,Home & Kitchen,Cast Iron Skillet,Asia Pacific,Enterprise,4,101.48,405.92
+ORD-1000,2025-08-07,Apparel,Rain Coat,South America,Consumer,3,61.91,185.73
+ORD-1154,2025-08-07,Beauty,Clay Mask,South America,Consumer,2,48.02,96.04
+ORD-1018,2025-08-08,Apparel,Running Jacket,North America,Enterprise,4,65.38,261.52
+ORD-1059,2025-08-08,Sports & Outdoors,Camping Tent,Asia Pacific,Small Business,4,19.47,77.88
+ORD-1177,2025-08-09,Beauty,Clay Mask,Europe,Enterprise,5,149.40,747.00
+ORD-1121,2025-08-10,Sports & Outdoors,Dumbbell Set,Europe,Small Business,3,147.62,442.86
+ORD-1049,2025-08-13,Books,The Pragmatic Programmer,North America,Consumer,1,33.02,33.02
+ORD-1063,2025-08-14,Apparel,Sneakers,North America,Enterprise,5,75.80,379.00
+ORD-1147,2025-08-14,Sports & Outdoors,Dumbbell Set,Asia Pacific,Enterprise,1,10.42,10.42
+ORD-1001,2025-08-16,Beauty,Hair Dryer,North America,Enterprise,4,68.33,273.32
+ORD-1085,2025-08-16,Sports & Outdoors,Bike Helmet,South America,Small Business,3,88.13,264.39
+ORD-1016,2025-08-17,Beauty,Clay Mask,Asia Pacific,Small Business,1,174.10,174.10
+ORD-1082,2025-08-18,Beauty,Sunscreen SPF50,North America,Consumer,1,182.82,182.82
+ORD-1080,2025-08-23,Books,The Pragmatic Programmer,South America,Enterprise,2,121.88,243.76
+ORD-1170,2025-08-28,Sports & Outdoors,Camping Tent,Europe,Consumer,2,97.50,195.00
+ORD-1094,2025-08-29,Sports & Outdoors,Dumbbell Set,North America,Consumer,4,82.61,330.44
+ORD-1066,2025-08-31,Electronics,Smartwatch,Asia Pacific,Small Business,5,20.21,101.05
+ORD-1131,2025-09-05,Apparel,Running Jacket,South America,Enterprise,3,197.81,593.43
+ORD-1021,2025-09-07,Apparel,Denim Jeans,Asia Pacific,Consumer,3,126.07,378.21
+ORD-1164,2025-09-08,Apparel,Wool Sweater,Asia Pacific,Small Business,1,180.02,180.02
+ORD-1175,2025-09-08,Beauty,Lip Balm Set,Asia Pacific,Enterprise,4,45.54,182.16
+ORD-1046,2025-09-09,Electronics,4K Monitor,Asia Pacific,Small Business,2,129.85,259.70
+ORD-1088,2025-09-10,Apparel,Rain Coat,South America,Enterprise,2,38.64,77.28
+ORD-1015,2025-09-12,Home & Kitchen,Coffee Grinder,North America,Small Business,2,49.32,98.64
+ORD-1051,2025-09-12,Home & Kitchen,Robot Vacuum,South America,Enterprise,5,75.57,377.85
+ORD-1096,2025-09-12,Electronics,Portable SSD,North America,Consumer,4,74.64,298.56
+ORD-1010,2025-09-15,Home & Kitchen,Coffee Grinder,Asia Pacific,Consumer,5,116.93,584.65
+ORD-1033,2025-09-18,Books,Deep Work,North America,Small Business,3,94.27,282.81
+ORD-1076,2025-09-21,Electronics,Wireless Earbuds,North America,Small Business,2,130.73,261.46
+ORD-1155,2025-09-27,Home & Kitchen,Cast Iron Skillet,North America,Enterprise,2,13.94,27.88
+ORD-1157,2025-09-28,Home & Kitchen,Stand Mixer,North America,Small Business,5,143.37,716.85
+ORD-1107,2025-09-30,Home & Kitchen,Coffee Grinder,Europe,Consumer,5,81.79,408.95
+ORD-1099,2025-10-01,Beauty,Hair Dryer,Europe,Consumer,5,118.93,594.65
+ORD-1143,2025-10-02,Home & Kitchen,Coffee Grinder,Europe,Small Business,2,102.94,205.88
+ORD-1174,2025-10-07,Sports & Outdoors,Dumbbell Set,Asia Pacific,Small Business,2,55.27,110.54
+ORD-1047,2025-10-08,Books,Deep Work,North America,Enterprise,5,113.50,567.50
+ORD-1123,2025-10-11,Electronics,Mechanical Keyboard,South America,Small Business,1,195.99,195.99
+ORD-1172,2025-10-12,Electronics,Mechanical Keyboard,Asia Pacific,Small Business,3,26.76,80.28
+ORD-1115,2025-10-16,Electronics,Smartwatch,North America,Small Business,2,24.78,49.56
+ORD-1137,2025-10-17,Sports & Outdoors,Trail Backpack,South America,Enterprise,3,192.06,576.18
+ORD-1128,2025-10-18,Electronics,Portable SSD,South America,Small Business,2,132.13,264.26
+ORD-1158,2025-10-19,Beauty,Sunscreen SPF50,South America,Consumer,2,88.27,176.54
+ORD-1138,2025-10-26,Electronics,Smartwatch,South America,Enterprise,2,32.55,65.10
+ORD-1037,2025-10-27,Electronics,4K Monitor,North America,Enterprise,3,27.98,83.94
+ORD-1148,2025-10-28,Books,The Pragmatic Programmer,North America,Consumer,2,163.25,326.50
+ORD-1161,2025-10-30,Electronics,Wireless Earbuds,South America,Small Business,1,129.63,129.63
+ORD-1075,2025-11-02,Apparel,Rain Coat,South America,Consumer,1,81.15,81.15
+ORD-1139,2025-11-02,Apparel,Wool Sweater,Asia Pacific,Small Business,2,111.60,223.20
+ORD-1029,2025-11-07,Sports & Outdoors,Camping Tent,Europe,Enterprise,4,76.36,305.44
+ORD-1062,2025-11-07,Electronics,Wireless Earbuds,Asia Pacific,Consumer,3,106.65,319.95
+ORD-1132,2025-11-13,Beauty,Hair Dryer,South America,Small Business,5,57.89,289.45
+ORD-1109,2025-11-15,Home & Kitchen,Robot Vacuum,North America,Enterprise,3,89.32,267.96
+ORD-1162,2025-11-15,Home & Kitchen,Air Fryer,North America,Consumer,2,188.31,376.62
+ORD-1045,2025-11-17,Apparel,Denim Jeans,South America,Enterprise,4,174.87,699.48
+ORD-1098,2025-11-19,Beauty,Lip Balm Set,Europe,Consumer,4,126.29,505.16
+ORD-1093,2025-11-20,Sports & Outdoors,Bike Helmet,Europe,Small Business,3,121.73,365.19
+ORD-1136,2025-11-21,Apparel,Denim Jeans,South America,Small Business,2,179.59,359.18
+ORD-1163,2025-11-24,Apparel,Wool Sweater,Europe,Small Business,2,59.91,119.82
+ORD-1011,2025-11-30,Apparel,Wool Sweater,Europe,Small Business,2,148.59,297.18
+ORD-1169,2025-11-30,Home & Kitchen,Cast Iron Skillet,Asia Pacific,Small Business,4,75.10,300.40
+ORD-1124,2025-12-02,Apparel,Rain Coat,Asia Pacific,Consumer,3,174.45,523.35
+ORD-1069,2025-12-05,Home & Kitchen,Cast Iron Skillet,Asia Pacific,Small Business,1,117.81,117.81
+ORD-1042,2025-12-07,Books,The Pragmatic Programmer,Asia Pacific,Consumer,3,152.55,457.65
+ORD-1030,2025-12-08,Sports & Outdoors,Camping Tent,Asia Pacific,Consumer,2,13.79,27.58
+ORD-1008,2025-12-10,Apparel,Rain Coat,North America,Consumer,1,78.48,78.48
+ORD-1087,2025-12-10,Apparel,Wool Sweater,Europe,Small Business,5,179.33,896.65
+ORD-1071,2025-12-11,Books,The Pragmatic Programmer,North America,Enterprise,1,108.06,108.06
+ORD-1160,2025-12-11,Books,Design Systems,North America,Small Business,5,86.05,430.25
+ORD-1060,2025-12-15,Sports & Outdoors,Camping Tent,North America,Consumer,4,154.59,618.36
+ORD-1111,2025-12-17,Books,Atomic Habits,North America,Consumer,4,160.64,642.56
+ORD-1038,2025-12-18,Books,Deep Work,Asia Pacific,Small Business,5,110.14,550.70
+ORD-1077,2025-12-21,Apparel,Sneakers,South America,Consumer,4,176.30,705.20
+ORD-1101,2025-12-22,Sports & Outdoors,Trail Backpack,South America,Enterprise,5,26.72,133.60
+ORD-1112,2025-12-22,Beauty,Lip Balm Set,North America,Enterprise,3,166.33,498.99
+ORD-1152,2025-12-22,Home & Kitchen,Cast Iron Skillet,North America,Consumer,3,130.64,391.92
+ORD-1073,2025-12-23,Beauty,Lip Balm Set,Asia Pacific,Enterprise,1,26.96,26.96
+ORD-1090,2025-12-26,Home & Kitchen,Robot Vacuum,North America,Enterprise,2,107.37,214.74
+ORD-1074,2025-12-28,Electronics,Mechanical Keyboard,Asia Pacific,Enterprise,4,72.25,289.00
+ORD-1153,2025-12-30,Books,Deep Work,Asia Pacific,Enterprise,5,173.24,866.20

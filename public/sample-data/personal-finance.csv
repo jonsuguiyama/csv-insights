@@ -1,0 +1,123 @@
+date,category,description,type,amount,account
+2025-01-01,Shopping,Clothing or general shopping,expense,119.65,Savings
+2025-01-04,Investment,Dividend or interest payout,income,32.16,Checking
+2025-01-07,Health,Pharmacy or clinic visit,expense,67.60,Checking
+2025-01-10,Subscriptions,Software or media subscription,expense,17.36,Checking
+2025-01-13,Subscriptions,Software or media subscription,expense,26.20,Checking
+2025-01-16,Subscriptions,Software or media subscription,expense,22.09,Savings
+2025-01-19,Entertainment,"Streaming, movies, games",expense,23.05,Savings
+2025-01-22,Freelance,Freelance project payment,income,681.73,Credit Card
+2025-01-25,Utilities,Electricity & water bill,expense,108.35,Credit Card
+2025-01-28,Groceries,Supermarket run,expense,121.65,Credit Card
+2025-01-31,Subscriptions,Software or media subscription,expense,36.08,Checking
+2025-02-03,Subscriptions,Software or media subscription,expense,24.83,Checking
+2025-02-06,Freelance,Freelance project payment,income,893.05,Credit Card
+2025-02-09,Subscriptions,Software or media subscription,expense,38.37,Credit Card
+2025-02-12,Utilities,Electricity & water bill,expense,112.07,Credit Card
+2025-02-15,Groceries,Supermarket run,expense,114.10,Checking
+2025-02-18,Health,Pharmacy or clinic visit,expense,68.67,Credit Card
+2025-02-21,Rent,Monthly apartment rent,expense,1555.75,Checking
+2025-02-24,Entertainment,"Streaming, movies, games",expense,45.90,Checking
+2025-02-27,Shopping,Clothing or general shopping,expense,57.11,Credit Card
+2025-03-02,Savings,Transfer to savings account,expense,255.06,Checking
+2025-03-05,Health,Pharmacy or clinic visit,expense,84.33,Savings
+2025-03-08,Dining Out,Restaurant or coffee shop,expense,20.13,Checking
+2025-03-11,Transport,Fuel / public transit,expense,70.60,Savings
+2025-03-14,Subscriptions,Software or media subscription,expense,41.12,Checking
+2025-03-17,Investment,Dividend or interest payout,income,144.32,Savings
+2025-03-20,Investment,Dividend or interest payout,income,98.02,Checking
+2025-03-23,Transport,Fuel / public transit,expense,52.54,Checking
+2025-03-26,Freelance,Freelance project payment,income,695.26,Checking
+2025-03-29,Entertainment,"Streaming, movies, games",expense,52.02,Savings
+2025-04-01,Utilities,Electricity & water bill,expense,65.64,Savings
+2025-04-04,Entertainment,"Streaming, movies, games",expense,43.58,Savings
+2025-04-07,Utilities,Electricity & water bill,expense,114.92,Checking
+2025-04-10,Subscriptions,Software or media subscription,expense,43.38,Savings
+2025-04-13,Utilities,Electricity & water bill,expense,84.89,Savings
+2025-04-16,Groceries,Supermarket run,expense,104.71,Savings
+2025-04-19,Rent,Monthly apartment rent,expense,1539.89,Checking
+2025-04-22,Dining Out,Restaurant or coffee shop,expense,40.27,Savings
+2025-04-25,Shopping,Clothing or general shopping,expense,197.16,Credit Card
+2025-04-28,Salary,Monthly paycheck,income,3872.16,Checking
+2025-05-01,Entertainment,"Streaming, movies, games",expense,18.14,Savings
+2025-05-04,Dining Out,Restaurant or coffee shop,expense,47.31,Checking
+2025-05-07,Entertainment,"Streaming, movies, games",expense,21.29,Checking
+2025-05-10,Salary,Monthly paycheck,income,3824.29,Credit Card
+2025-05-13,Entertainment,"Streaming, movies, games",expense,53.25,Credit Card
+2025-05-16,Shopping,Clothing or general shopping,expense,121.31,Savings
+2025-05-19,Freelance,Freelance project payment,income,638.08,Checking
+2025-05-22,Rent,Monthly apartment rent,expense,1531.00,Savings
+2025-05-25,Utilities,Electricity & water bill,expense,84.63,Credit Card
+2025-05-28,Subscriptions,Software or media subscription,expense,27.35,Savings
+2025-05-31,Health,Pharmacy or clinic visit,expense,86.27,Credit Card
+2025-06-03,Utilities,Electricity & water bill,expense,75.94,Credit Card
+2025-06-06,Dining Out,Restaurant or coffee shop,expense,51.35,Savings
+2025-06-09,Subscriptions,Software or media subscription,expense,44.58,Checking
+2025-06-12,Freelance,Freelance project payment,income,736.15,Savings
+2025-06-15,Transport,Fuel / public transit,expense,56.36,Checking
+2025-06-18,Freelance,Freelance project payment,income,417.95,Credit Card
+2025-06-21,Investment,Dividend or interest payout,income,50.30,Credit Card
+2025-06-24,Health,Pharmacy or clinic visit,expense,59.89,Checking
+2025-06-27,Health,Pharmacy or clinic visit,expense,116.92,Credit Card
+2025-06-30,Entertainment,"Streaming, movies, games",expense,12.52,Credit Card
+2025-07-03,Groceries,Supermarket run,expense,64.33,Checking
+2025-07-06,Rent,Monthly apartment rent,expense,1571.77,Checking
+2025-07-09,Transport,Fuel / public transit,expense,23.24,Savings
+2025-07-12,Investment,Dividend or interest payout,income,183.76,Checking
+2025-07-15,Health,Pharmacy or clinic visit,expense,148.89,Credit Card
+2025-07-18,Investment,Dividend or interest payout,income,57.72,Checking
+2025-07-21,Utilities,Electricity & water bill,expense,77.85,Savings
+2025-07-24,Health,Pharmacy or clinic visit,expense,50.01,Checking
+2025-07-27,Transport,Fuel / public transit,expense,79.56,Credit Card
+2025-07-30,Utilities,Electricity & water bill,expense,124.08,Checking
+2025-08-02,Investment,Dividend or interest payout,income,147.45,Savings
+2025-08-05,Savings,Transfer to savings account,expense,477.18,Credit Card
+2025-08-08,Subscriptions,Software or media subscription,expense,24.55,Savings
+2025-08-11,Subscriptions,Software or media subscription,expense,15.53,Checking
+2025-08-14,Dining Out,Restaurant or coffee shop,expense,21.80,Checking
+2025-08-17,Dining Out,Restaurant or coffee shop,expense,20.23,Savings
+2025-08-20,Dining Out,Restaurant or coffee shop,expense,31.98,Credit Card
+2025-08-23,Health,Pharmacy or clinic visit,expense,54.17,Credit Card
+2025-08-26,Dining Out,Restaurant or coffee shop,expense,72.14,Savings
+2025-08-29,Savings,Transfer to savings account,expense,405.94,Savings
+2025-09-01,Entertainment,"Streaming, movies, games",expense,36.35,Savings
+2025-09-04,Shopping,Clothing or general shopping,expense,166.42,Checking
+2025-09-07,Subscriptions,Software or media subscription,expense,16.03,Checking
+2025-09-10,Dining Out,Restaurant or coffee shop,expense,43.52,Credit Card
+2025-09-13,Rent,Monthly apartment rent,expense,1574.13,Savings
+2025-09-16,Salary,Monthly paycheck,income,4106.14,Checking
+2025-09-19,Subscriptions,Software or media subscription,expense,37.08,Checking
+2025-09-22,Investment,Dividend or interest payout,income,163.19,Savings
+2025-09-25,Shopping,Clothing or general shopping,expense,86.23,Credit Card
+2025-09-28,Health,Pharmacy or clinic visit,expense,99.52,Checking
+2025-10-01,Subscriptions,Software or media subscription,expense,20.52,Savings
+2025-10-04,Shopping,Clothing or general shopping,expense,184.60,Savings
+2025-10-07,Groceries,Supermarket run,expense,125.98,Checking
+2025-10-10,Savings,Transfer to savings account,expense,374.15,Checking
+2025-10-13,Groceries,Supermarket run,expense,56.45,Credit Card
+2025-10-16,Transport,Fuel / public transit,expense,26.91,Savings
+2025-10-19,Investment,Dividend or interest payout,income,164.84,Savings
+2025-10-22,Subscriptions,Software or media subscription,expense,38.75,Credit Card
+2025-10-25,Freelance,Freelance project payment,income,650.31,Savings
+2025-10-28,Rent,Monthly apartment rent,expense,1561.00,Checking
+2025-10-31,Subscriptions,Software or media subscription,expense,34.64,Checking
+2025-11-03,Groceries,Supermarket run,expense,40.96,Credit Card
+2025-11-06,Utilities,Electricity & water bill,expense,83.89,Credit Card
+2025-11-09,Rent,Monthly apartment rent,expense,1489.01,Checking
+2025-11-12,Investment,Dividend or interest payout,income,158.06,Credit Card
+2025-11-15,Rent,Monthly apartment rent,expense,1589.16,Credit Card
+2025-11-18,Groceries,Supermarket run,expense,112.59,Credit Card
+2025-11-21,Dining Out,Restaurant or coffee shop,expense,23.81,Checking
+2025-11-24,Investment,Dividend or interest payout,income,120.92,Credit Card
+2025-11-27,Utilities,Electricity & water bill,expense,107.47,Credit Card
+2025-11-30,Investment,Dividend or interest payout,income,83.95,Checking
+2025-12-03,Investment,Dividend or interest payout,income,53.25,Checking
+2025-12-06,Subscriptions,Software or media subscription,expense,21.81,Checking
+2025-12-09,Investment,Dividend or interest payout,income,158.33,Credit Card
+2025-12-12,Health,Pharmacy or clinic visit,expense,40.99,Checking
+2025-12-15,Rent,Monthly apartment rent,expense,1494.93,Credit Card
+2025-12-18,Subscriptions,Software or media subscription,expense,40.00,Checking
+2025-12-21,Entertainment,"Streaming, movies, games",expense,44.15,Savings
+2025-12-24,Utilities,Electricity & water bill,expense,115.54,Checking
+2025-12-27,Dining Out,Restaurant or coffee shop,expense,49.91,Savings
+2025-12-30,Entertainment,"Streaming, movies, games",expense,35.77,Credit Card
