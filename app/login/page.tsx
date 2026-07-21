@@ -1,7 +1,31 @@
+import Link from "next/link";
+import {
+  Card,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+  CardContent,
+} from "@/components/ui/card";
+import { OAuthButtons } from "@/components/auth/oauth-buttons";
+
 export default function LoginPage() {
   return (
-    <div className="flex flex-1 items-center justify-center">
-      <p className="text-zinc-500 dark:text-zinc-400">Login page - TODO</p>
+    <div className="flex flex-1 items-center justify-center px-4">
+      <Card className="w-full max-w-sm">
+        <CardHeader>
+          <Link href="/" className="text-sm font-semibold tracking-tight">
+            CSV Insights
+          </Link>
+          <CardTitle className="text-lg">Sign in</CardTitle>
+          <CardDescription>
+            Use GitHub or Google to access your dashboard. No password, no
+            forms — you&apos;re in within a click.
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <OAuthButtons />
+        </CardContent>
+      </Card>
     </div>
   );
 }
