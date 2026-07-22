@@ -16,9 +16,31 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description =
+  "Upload a CSV, get instant charts. No setup required.";
+
 export const metadata: Metadata = {
-  title: "CSV Insights",
-  description: "Upload a CSV, get instant charts. No setup required.",
+  metadataBase: new URL(
+    process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : "http://localhost:3000"
+  ),
+  title: {
+    default: "CSV Insights",
+    template: "%s · CSV Insights",
+  },
+  description,
+  openGraph: {
+    title: "CSV Insights",
+    description,
+    siteName: "CSV Insights",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CSV Insights",
+    description,
+  },
 };
 
 export default function RootLayout({

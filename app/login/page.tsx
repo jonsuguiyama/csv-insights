@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Card,
@@ -7,6 +8,10 @@ import {
   CardContent,
 } from "@/components/ui/card";
 import { OAuthButtons } from "@/components/auth/oauth-buttons";
+
+export const metadata: Metadata = {
+  title: "Sign in",
+};
 
 export default function LoginPage() {
   return (
