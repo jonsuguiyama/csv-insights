@@ -7,6 +7,7 @@ import type {
   StatTile,
   TimeSeriesDatum,
 } from "@/types/csv";
+import { humanizeColumnName } from "@/lib/format";
 
 const MAX_CATEGORIES = 8;
 const MAX_RAW_TIME_POINTS = 60;
@@ -45,7 +46,10 @@ function buildStats(parsed: ParsedCsv, numericColumns: CsvColumn[]): StatTile[] 
       .filter((v): v is number => typeof v === "number");
     if (values.length === 0) continue;
     const sum = values.reduce((a, b) => a + b, 0);
-    stats.push({ label: `Total ${column.name}`, value: formatNumber(sum) });
+    stats.push({
+      label: `Total ${humanizeColumnName(column.name)}`,
+      value: formatNumber(sum),
+    });
   }
 
   return stats;
@@ -125,8 +129,8 @@ function buildCategoryBreakdown(
   }
 
   const title = numericColumn
-    ? `${numericColumn.name} by ${categoryColumn.name}`
-    : `Count by ${categoryColumn.name}`;
+    ? `${humanizeColumnName(numericColumn.name)} by ${humanizeColumnName(categoryColumn.name)}`
+    : `Count by ${humanizeColumnName(categoryColumn.name)}`;
 
   return { title, data };
 }
@@ -166,7 +170,7 @@ function buildTimeSeries(
     .sort((a, b) => a.period.localeCompare(b.period));
 
   const title = numericColumn
-    ? `${numericColumn.name} over time`
+    ? `${humanizeColumnName(numericColumn.name)} over time`
     : "Records over time";
 
   return { title, data };

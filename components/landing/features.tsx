@@ -29,7 +29,7 @@ const features = [
     icon: BarChartIcon,
     title: "Instant charts",
     description:
-      "Bar, line, and pie charts are generated automatically from your data — no manual configuration.",
+      "Bar charts, trend lines, and summary stats are generated automatically from your data — no manual configuration.",
   },
   {
     icon: Shield02Icon,

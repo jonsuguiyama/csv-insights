@@ -1,7 +1,14 @@
-export default function DashboardPage() {
+import { auth } from "@/lib/auth";
+import { DashboardNav } from "@/components/dashboard/dashboard-nav";
+import { DashboardShell } from "@/components/dashboard/dashboard-shell";
+
+export default async function DashboardPage() {
+  const session = await auth();
+
   return (
-    <div className="flex flex-1 items-center justify-center">
-      <p className="text-zinc-500 dark:text-zinc-400">Dashboard page - TODO</p>
+    <div className="flex flex-1 flex-col">
+      <DashboardNav user={session?.user ?? {}} />
+      <DashboardShell />
     </div>
   );
 }
