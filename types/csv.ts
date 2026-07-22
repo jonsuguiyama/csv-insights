@@ -24,3 +24,24 @@ export interface SampleDataset {
   description: string;
   fileName: string;
 }
+
+export interface StatTile {
+  label: string;
+  value: string;
+}
+
+export interface CategoryDatum {
+  category: string;
+  value: number;
+}
+
+export interface TimeSeriesDatum {
+  period: string;
+  value: number;
+}
+
+export interface CsvInsights {
+  stats: StatTile[];
+  categoryBreakdown: { title: string; data: CategoryDatum[] } | null;
+  timeSeries: { title: string; data: TimeSeriesDatum[] } | null;
+}
