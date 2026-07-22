@@ -9,25 +9,19 @@ export function Hero() {
         <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
           CSV → Charts, instantly
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+        <h1 className="font-heading text-4xl tracking-tight text-balance sm:text-5xl">
           Turn a spreadsheet into a clear dashboard in seconds.
         </h1>
         <p className="max-w-md text-base text-muted-foreground">
-          Upload a CSV — or pick a ready-made sample — and CSV Insights
-          builds interactive charts automatically. No setup, no config,
-          just answers.
+          Upload a CSV (or pick a ready-made sample) and CSV Insights builds
+          interactive charts automatically. No setup, no config, just
+          answers.
         </p>
         <div className="flex flex-wrap gap-3">
           <Button
             size="lg"
             nativeButton={false}
             render={<Link href="/login">Sign in to try it</Link>}
-          />
-          <Button
-            size="lg"
-            variant="outline"
-            nativeButton={false}
-            render={<Link href="#features">See how it works</Link>}
           />
         </div>
       </div>

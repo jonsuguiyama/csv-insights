@@ -5,6 +5,7 @@ import { useTheme } from "next-themes";
 import { HugeiconsIcon } from "@hugeicons/react";
 import { Sun02Icon, Moon02Icon } from "@hugeicons/core-free-icons";
 import { Button } from "@/components/ui/button";
+import { Tooltip, TooltipTrigger, TooltipContent } from "@/components/ui/tooltip";
 
 const emptySubscribe = () => () => {};
 
@@ -30,14 +31,20 @@ export function ThemeToggle() {
   const label = isDark ? "Switch to light mode" : "Switch to dark mode";
 
   return (
-    <Button
-      variant="ghost"
-      size="icon"
-      aria-label={label}
-      title={label}
-      onClick={() => setTheme(isDark ? "light" : "dark")}
-    >
-      <HugeiconsIcon icon={isDark ? Sun02Icon : Moon02Icon} size={16} />
-    </Button>
+    <Tooltip>
+      <TooltipTrigger
+        render={
+          <Button
+            variant="ghost"
+            size="icon"
+            aria-label={label}
+            onClick={() => setTheme(isDark ? "light" : "dark")}
+          >
+            <HugeiconsIcon icon={isDark ? Sun02Icon : Moon02Icon} size={16} />
+          </Button>
+        }
+      />
+      <TooltipContent>{label}</TooltipContent>
+    </Tooltip>
   );
 }

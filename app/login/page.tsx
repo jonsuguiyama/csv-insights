@@ -18,14 +18,17 @@ export default function LoginPage() {
     <div className="flex flex-1 items-center justify-center px-4">
       <Card className="w-full max-w-sm">
         <CardHeader>
-          <Link href="/" className="text-sm font-semibold tracking-tight">
+          <Link
+            href="/"
+            className="mb-6 text-sm font-semibold tracking-tight"
+          >
             CSV Insights
           </Link>
           <CardTitle className="text-lg">Sign in</CardTitle>
           <CardDescription>
             Use GitHub or Google to access your dashboard.
             <br />
-            No password, no forms — you&apos;re in within a click.
+            No password, no forms - you&apos;re in within a click.
           </CardDescription>
         </CardHeader>
         <CardContent>
