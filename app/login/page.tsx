@@ -23,8 +23,9 @@ export default function LoginPage() {
           </Link>
           <CardTitle className="text-lg">Sign in</CardTitle>
           <CardDescription>
-            Use GitHub or Google to access your dashboard. No password, no
-            forms — you&apos;re in within a click.
+            Use GitHub or Google to access your dashboard.
+            <br />
+            No password, no forms — you&apos;re in within a click.
           </CardDescription>
         </CardHeader>
         <CardContent>
