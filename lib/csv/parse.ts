@@ -16,8 +16,14 @@ export function parseCsv(csvText: string, fileName: string): ParsedCsv {
     const row: CsvRow = {};
     for (const column of columns) {
       const raw = (rawRow[column.name] ?? "").trim();
-      row[column.name] =
-        raw === "" ? null : column.type === "number" ? Number(raw) : raw;
+      if (raw === "") {
+        row[column.name] = null;
+      } else if (column.type === "number") {
+        const num = Number(raw);
+        row[column.name] = Number.isNaN(num) ? null : num;
+      } else {
+        row[column.name] = raw;
+      }
     }
     return row;
   });

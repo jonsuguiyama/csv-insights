@@ -7,6 +7,8 @@ import { parseCsv } from "@/lib/csv/parse";
 import type { ParsedCsv } from "@/types/csv";
 import { cn } from "@/lib/utils";
 
+const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024; // 5MB — parsing happens in the browser
+
 export function CsvUploader({
   onLoad,
 }: {
@@ -21,6 +23,10 @@ export function CsvUploader({
       setError(null);
       if (!file.name.toLowerCase().endsWith(".csv")) {
         setError("Please choose a .csv file.");
+        return;
+      }
+      if (file.size > MAX_FILE_SIZE_BYTES) {
+        setError("This file is larger than 5MB — try a smaller sample.");
         return;
       }
       const reader = new FileReader();
@@ -65,7 +71,7 @@ export function CsvUploader({
       <p className="text-sm">
         <button
           type="button"
-          className="font-medium underline underline-offset-2"
+          className="font-medium underline underline-offset-2 transition-colors hover:text-muted-foreground"
           onClick={() => inputRef.current?.click()}
         >
           Choose a CSV file
