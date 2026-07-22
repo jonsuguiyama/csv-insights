@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Archivo_Black, Geist_Mono, Inter } from "next/font/google";
+import { Geist_Mono, Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -8,9 +8,9 @@ import { Footer } from "@/components/landing/footer";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
-const archivoBlack = Archivo_Black({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: "400",
+  weight: ["600", "700"],
   variable: "--font-heading",
 });
 
@@ -61,7 +61,7 @@ export default function RootLayout({
         geistMono.variable,
         "font-sans",
         inter.variable,
-        archivoBlack.variable
+        spaceGrotesk.variable
       )}
     >
       <body className="min-h-full flex flex-col">

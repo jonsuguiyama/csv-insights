@@ -42,7 +42,7 @@ const features = [
 export function Features() {
   return (
     <section id="features" className="px-6 py-16 sm:px-10 sm:py-24">
-      <h2 className="font-heading mx-auto mb-8 max-w-5xl text-3xl tracking-tight">
+      <h2 className="font-heading mx-auto mb-8 max-w-5xl text-4xl font-bold tracking-tight">
         How it works
       </h2>
       <div className="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2">

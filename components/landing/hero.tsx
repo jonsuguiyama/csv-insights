@@ -9,7 +9,7 @@ export function Hero() {
         <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
           CSV → Charts, instantly
         </p>
-        <h1 className="font-heading text-4xl tracking-tight text-balance sm:text-5xl">
+        <h1 className="font-heading text-5xl font-bold tracking-tight text-balance sm:text-6xl">
           Turn a spreadsheet into a clear dashboard in seconds.
         </h1>
         <p className="max-w-md text-base text-muted-foreground">
