@@ -4,6 +4,10 @@ import { TrendLineChart } from "@/components/charts/trend-line-chart";
 import type { CsvInsights } from "@/types/csv";
 
 export function InsightsView({ insights }: { insights: CsvInsights }) {
+  const hasBothCharts = Boolean(
+    insights.categoryBreakdown && insights.timeSeries
+  );
+
   return (
     <div className="flex flex-col gap-6">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -13,16 +17,20 @@ export function InsightsView({ insights }: { insights: CsvInsights }) {
       </div>
       <div className="grid gap-6 lg:grid-cols-2">
         {insights.categoryBreakdown && (
-          <CategoryBarChart
-            title={insights.categoryBreakdown.title}
-            data={insights.categoryBreakdown.data}
-          />
+          <div className={hasBothCharts ? undefined : "lg:col-span-2"}>
+            <CategoryBarChart
+              title={insights.categoryBreakdown.title}
+              data={insights.categoryBreakdown.data}
+            />
+          </div>
         )}
         {insights.timeSeries && (
-          <TrendLineChart
-            title={insights.timeSeries.title}
-            data={insights.timeSeries.data}
-          />
+          <div className={hasBothCharts ? undefined : "lg:col-span-2"}>
+            <TrendLineChart
+              title={insights.timeSeries.title}
+              data={insights.timeSeries.data}
+            />
+          </div>
         )}
       </div>
     </div>

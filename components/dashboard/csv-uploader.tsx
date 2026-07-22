@@ -2,7 +2,7 @@
 
 import { useCallback, useRef, useState } from "react";
 import { HugeiconsIcon } from "@hugeicons/react";
-import { CloudUploadIcon } from "@hugeicons/core-free-icons";
+import { CloudUploadIcon, Loading03Icon } from "@hugeicons/core-free-icons";
 import { parseCsv } from "@/lib/csv/parse";
 import type { ParsedCsv } from "@/types/csv";
 import { cn } from "@/lib/utils";
@@ -16,6 +16,7 @@ export function CsvUploader({
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [isDragging, setIsDragging] = useState(false);
+  const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const handleFile = useCallback(
@@ -29,17 +30,22 @@ export function CsvUploader({
         setError("This file is larger than 5MB — try a smaller sample.");
         return;
       }
+      setIsLoading(true);
       const reader = new FileReader();
       reader.onload = () => {
         const text = String(reader.result ?? "");
         const parsed = parseCsv(text, file.name);
         if (parsed.rows.length === 0) {
+          setIsLoading(false);
           setError("This file doesn't seem to contain any rows.");
           return;
         }
         onLoad(parsed);
       };
-      reader.onerror = () => setError("Could not read this file.");
+      reader.onerror = () => {
+        setIsLoading(false);
+        setError("Could not read this file.");
+      };
       reader.readAsText(file);
     },
     [onLoad]
@@ -59,30 +65,36 @@ export function CsvUploader({
       onDrop={(e) => {
         e.preventDefault();
         setIsDragging(false);
+        if (isLoading) return;
         const file = e.dataTransfer.files?.[0];
         if (file) handleFile(file);
       }}
     >
       <HugeiconsIcon
-        icon={CloudUploadIcon}
+        icon={isLoading ? Loading03Icon : CloudUploadIcon}
         size={24}
-        className="text-muted-foreground"
+        className={cn("text-muted-foreground", isLoading && "animate-spin")}
       />
-      <p className="text-sm">
-        <button
-          type="button"
-          className="font-medium underline underline-offset-2 transition-colors hover:text-muted-foreground"
-          onClick={() => inputRef.current?.click()}
-        >
-          Choose a CSV file
-        </button>{" "}
-        or drag it here
-      </p>
+      {isLoading ? (
+        <p className="text-sm text-muted-foreground">Parsing…</p>
+      ) : (
+        <p className="text-sm">
+          <button
+            type="button"
+            className="font-medium underline underline-offset-2 transition-colors hover:text-muted-foreground"
+            onClick={() => inputRef.current?.click()}
+          >
+            Choose a CSV file
+          </button>{" "}
+          or drag it here
+        </p>
+      )}
       <input
         ref={inputRef}
         type="file"
         accept=".csv"
         className="sr-only"
+        disabled={isLoading}
         onChange={(e) => {
           const file = e.target.files?.[0];
           if (file) handleFile(file);
