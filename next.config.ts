@@ -30,6 +30,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.join(__dirname),
   },
+  // Vercel's own build pipeline already produces an optimized deployment;
+  // "standalone" output is only needed for the Docker image, set via
+  // DOCKER_BUILD in the Dockerfile so it doesn't affect Vercel builds.
+  output: process.env.DOCKER_BUILD ? "standalone" : undefined,
   async headers() {
     return [
       {
