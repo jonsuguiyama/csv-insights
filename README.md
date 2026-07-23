@@ -1,5 +1,7 @@
 # CSV Insights
 
+[![CI](https://github.com/jonsuguiyama/csv-insights/actions/workflows/ci.yml/badge.svg)](https://github.com/jonsuguiyama/csv-insights/actions/workflows/ci.yml)
+
 Upload a CSV, get instant charts. Sign in with GitHub or Google, drop in a
 file (or pick one of three sample datasets), and the dashboard builds a
 bar chart, a trend line, and summary stats automatically — no manual
@@ -84,6 +86,10 @@ The GitHub OAuth E2E test needs real credentials in `.env.local` (see
 [OAuth setup](#oauth-setup)) and is skipped automatically if they're not
 present, so a fresh clone can still run the rest of the suite with zero
 config.
+
+Both suites run automatically on every push and pull request via
+[GitHub Actions](.github/workflows/ci.yml) — see the badge at the top of
+this file.
 
 ## Security
 

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  # A structurally valid but non-secret value. Auth.js requires AUTH_SECRET
+  # to be present to initialize (even to correctly report "no session"), but
+  # CI never exercises a real login, so a fixed CI-only value is fine here -
+  # it is not, and must never become, a real production secret.
+  AUTH_SECRET: ci-only-placeholder-secret-not-used-in-production
+
+jobs:
+  test:
+    name: Lint & unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+
+  e2e:
+    name: E2E tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+        # AUTH_GITHUB_ID is intentionally unset in CI, so the real-OAuth-
+        # redirect test skips itself automatically (see e2e/auth.spec.ts) -
+        # no OAuth secrets need to be exposed to this workflow.
+      - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
