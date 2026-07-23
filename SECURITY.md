@@ -15,6 +15,12 @@ This document records the security review performed on this project: what was ch
 | Open redirects | `signIn()` / `signOut()` server actions (`lib/actions/auth.ts`) use hardcoded `redirectTo` literals (`/dashboard`, `/`), never user-supplied values. | **Clean.** |
 | HTTP security headers | The app shipped with zero security headers. | **Fixed.** Added `Content-Security-Policy`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy` via `next.config.ts`. The CSP restricts scripts/styles/connections to same-origin and allows images only from `self` plus the GitHub/Google avatar CDNs actually used by the OAuth profile pictures. |
 
+### A note on `script-src 'unsafe-inline'`
+
+The CSP's `script-src` includes `'unsafe-inline'`. This was not the first version shipped — a stricter `script-src 'self'` (no inline scripts at all) broke the app in production: `next-themes` injects a small inline `<script>` into `<head>` to set the theme class before hydration (avoiding a flash of the wrong theme), and blocking it caused a hydration mismatch that cascaded into every other client component on the page failing silently (the theme toggle, the carousel's controls, and the OAuth sign-in buttons all stopped responding).
+
+The strict alternative is a per-request nonce (see [Next.js's CSP guide](https://nextjs.org/docs/app/guides/content-security-policy)), but that requires moving CSP generation into `proxy.ts` and forces **every page into dynamic rendering** — no more static generation, no CDN caching, for the entire app. That's a real cost to pay to avoid inline scripts in an app that has no `dangerouslySetInnerHTML`, no `eval`, and renders all user content (CSV values) through React's default auto-escaping — i.e. an app with essentially no inline-script injection surface to begin with. Next.js's own docs list `'unsafe-inline'` as the recommended default for exactly this case ("Without Nonces"). Given that trade-off, `'unsafe-inline'` was kept for `script-src`.
+
 ## Dependency audit (`npm audit`)
 
 Before | After
