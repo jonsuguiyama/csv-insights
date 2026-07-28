@@ -79,7 +79,7 @@ export function FeatureCarousel() {
                     alt={`${feature.alt} (placeholder illustration, final artwork coming soon)`}
                     fill
                     sizes="504px"
-                    className="object-contain object-bottom px-4 pt-2"
+                    className="object-contain object-bottom"
                     priority={index === 0}
                   />
                 </div>
