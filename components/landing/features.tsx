@@ -73,7 +73,7 @@ export function FeatureCarousel() {
           {features.map((feature, index) => (
             <CarouselItem key={feature.title}>
               <Card className="relative gap-0 overflow-hidden py-0">
-                <div className="relative h-72 border-b bg-white">
+                <div className="relative h-[265px] border-b bg-white">
                   <Image
                     src={feature.image}
                     alt={`${feature.alt} (placeholder illustration, final artwork coming soon)`}
