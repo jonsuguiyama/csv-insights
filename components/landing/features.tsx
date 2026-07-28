@@ -73,13 +73,13 @@ export function FeatureCarousel() {
           {features.map((feature, index) => (
             <CarouselItem key={feature.title}>
               <Card className="relative gap-0 overflow-hidden py-0">
-                <div className="relative h-64 border-b bg-white">
+                <div className="relative h-72 border-b bg-white">
                   <Image
                     src={feature.image}
                     alt={`${feature.alt} (placeholder illustration, final artwork coming soon)`}
                     fill
                     sizes="504px"
-                    className="object-contain p-8"
+                    className="object-contain object-bottom px-4 pt-2"
                     priority={index === 0}
                   />
                 </div>
