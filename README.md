@@ -1,6 +1,9 @@
 # CSV Insights
 
 [![CI](https://github.com/jonsuguiyama/csv-insights/actions/workflows/ci.yml/badge.svg)](https://github.com/jonsuguiyama/csv-insights/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/jonsuguiyama/csv-insights/graph/badge.svg)](https://codecov.io/gh/jonsuguiyama/csv-insights)
+[![Version](https://img.shields.io/github/package-json/v/jonsuguiyama/csv-insights)](https://github.com/jonsuguiyama/csv-insights/blob/main/package.json)
+[![License](https://img.shields.io/github/license/jonsuguiyama/csv-insights)](https://github.com/jonsuguiyama/csv-insights/blob/main/LICENSE)
 
 Upload a CSV, get instant charts. Sign in with GitHub or Google, drop in a
 file (or pick one of three sample datasets), and the dashboard builds a
