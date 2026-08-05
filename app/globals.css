@@ -142,6 +142,9 @@
   html {
     scroll-behavior: auto;
   }
+  .animate-carousel-progress {
+    animation: none;
+  }
 }
 
 @keyframes carousel-progress {
