@@ -1,6 +1,8 @@
 "use client";
 
 import { useState, useTransition } from "react";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { Loading03Icon } from "@hugeicons/core-free-icons";
 import {
   Select,
   SelectContent,
@@ -58,7 +60,12 @@ export function SampleDatasetPicker({
       {selected && (
         <p className="text-xs text-muted-foreground">{selected.description}</p>
       )}
-      {isPending && <p className="text-xs text-muted-foreground">Loading…</p>}
+      {isPending && (
+        <p className="flex items-center gap-1.5 text-xs text-muted-foreground">
+          <HugeiconsIcon icon={Loading03Icon} size={14} className="animate-spin" />
+          Loading…
+        </p>
+      )}
       {error && <p className="text-xs text-destructive">{error}</p>}
     </div>
   );

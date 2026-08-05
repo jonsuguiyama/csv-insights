@@ -17,6 +17,7 @@ import {
   CarouselNext,
   type CarouselApi,
 } from "@/components/ui/carousel";
+import { usePrefersReducedMotion } from "@/lib/use-prefers-reduced-motion";
 
 const features = [
   {
@@ -55,6 +56,7 @@ export function FeatureCarousel() {
   const [autoplay] = useState(() =>
     Autoplay({ delay: 7000, stopOnInteraction: false })
   );
+  const prefersReducedMotion = usePrefersReducedMotion();
 
   useEffect(() => {
     if (!api) return;
@@ -63,12 +65,12 @@ export function FeatureCarousel() {
 
   const goTo = (index: number) => {
     api?.scrollTo(index);
-    autoplay.reset();
+    if (!prefersReducedMotion) autoplay.reset();
   };
 
   return (
     <div className="relative w-full max-w-[504px] shrink-0">
-      <Carousel setApi={setApi} plugins={[autoplay]}>
+      <Carousel setApi={setApi} plugins={prefersReducedMotion ? [] : [autoplay]}>
         <CarouselContent>
           {features.map((feature, index) => (
             <CarouselItem key={feature.title}>
@@ -87,7 +89,7 @@ export function FeatureCarousel() {
                   <CardTitle className="text-base">{feature.title}</CardTitle>
                   <CardDescription>{feature.description}</CardDescription>
                 </CardHeader>
-                {index === current && (
+                {index === current && !prefersReducedMotion && (
                   <div className="absolute inset-x-0 bottom-0 h-0.5 bg-border">
                     <div
                       key={current}
@@ -102,13 +104,13 @@ export function FeatureCarousel() {
         <CarouselPrevious
           onClick={() => {
             api?.scrollPrev();
-            autoplay.reset();
+            if (!prefersReducedMotion) autoplay.reset();
           }}
         />
         <CarouselNext
           onClick={() => {
             api?.scrollNext();
-            autoplay.reset();
+            if (!prefersReducedMotion) autoplay.reset();
           }}
         />
       </Carousel>
