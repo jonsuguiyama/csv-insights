@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="flex flex-1 flex-col">
       <NavBar />
-      <main className="flex flex-1 flex-col">
+      <main id="main-content" className="flex flex-1 flex-col">
         <Hero />
       </main>
     </div>
